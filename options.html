@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>設定 - Visual Dictionary</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Visual Dictionary 設定</h1>
+    <p>APIキーを入力して保存してください。</p>
+    
+    <div class="form-group">
+      <label for="googleApiKey">Google Cloud Translation API キー:</label>
+      <input type="text" id="googleApiKey" placeholder="AIzaSy...">
+    </div>
+    
+    <div class="form-group">
+      <label for="pixabayApiKey">Pixabay API キー:</label>
+      <input type="text" id="pixabayApiKey" placeholder="12345678-...">
+    </div>
+    
+    <button id="saveBtn">保存する</button>
+    <p id="statusMsg"></p>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

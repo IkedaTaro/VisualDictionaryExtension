@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Visual Dictionary",
+  "version": "1.0",
+  "description": "Select an English word to see its translation and image.",
+  "permissions": ["activeTab", "storage", "contextMenus", "scripting"],
+  "host_permissions": [
+    "https://translation.googleapis.com/*",
+    "https://pixabay.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["content.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Visual Dictionary"
+  },
+  "options_page": "options.html"
+}

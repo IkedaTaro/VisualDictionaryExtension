@@ -1,0 +1,68 @@
+body {
+  font-family: sans-serif;
+  width: 250px;
+  margin: 0;
+  padding: 10px;
+  background-color: #ffffff;
+}
+
+.container h2 {
+  font-size: 16px;
+  margin-top: 0;
+}
+
+input[type="text"] {
+  width: calc(100% - 16px);
+  padding: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+#resultArea {
+  margin-top: 15px;
+}
+
+.result-box {
+  border: 1px dashed #999;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+.result-box .word {
+  font-weight: bold;
+  font-size: 16px;
+  color: #0056b3;
+  margin: 0 0 5px 0;
+}
+
+.result-box .translated {
+  margin: 0 0 10px 0;
+}
+
+.result-box img {
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+.no-img {
+  color: #666;
+  font-size: 12px;
+}
